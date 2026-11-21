@@ -3,24 +3,25 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Aditya : Portfolio</title>
+        <title>Aditya Pratap Vishwakarma | Portfolio</title>
         <link rel="icon" href="5-removebg-preview.png" />
         <link rel="stylesheet" href="bootstrap.css" />
-        <link rel="stylesheet" href="style.css" />
+        <link rel="stylesheet" href="assets/css/portfolio.css" />
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
             integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
             crossorigin="anonymous" referrerpolicy="no-referrer" />
-        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+        <link id="aos-styles" href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" media="not all" />
     </head>
     <body class="bg-black">
-        <div class="container-fluid">
-            <div class="row bg-dark text-white top-navbar sticky-top">
+        <a class="skip-link visually-hidden-focusable" href="#main-content">Skip to content</a>
+        <header class="container-fluid bg-dark text-white top-navbar sticky-top">
+            <div class="row align-items-center">
                 <div class="col-sm-2 text-center mt-1 mx-auto">
-                    <h1 class="h4">
+                    <p class="h4">
                         <a href="#home" class="text-decoration-none text-white">Aditya Pratap.</a>
-                    </h1>
+                    </p>
                 </div>
-                <div class="col-sm-7">
+                <nav class="col-sm-7" aria-label="Portfolio sections">
                     <ul class="nav justify-content-center">
                         <li class="nav-item">
                             <a class="nav-link text-white hover-color" href="#home">Home</a>
@@ -38,18 +39,21 @@
                             <a class="nav-link text-white hover-color" href="#contact">Contact</a>
                         </li>
                     </ul>
-                </div>
+                </nav>
             </div>
-            <div class="row bg-black" id="home">
+        </header>
+
+        <main id="main-content" class="container-fluid" tabindex="-1">
+            <section class="row bg-black" id="home" aria-labelledby="home-heading">
                 <div class="col-sm-10 mx-auto">
                     <div class="row">
                         <div class="col-sm-6 mx-auto my-5">
-                            <h1 class="text-white h5">
+                            <h1 id="home-heading" class="text-white h5">
                                 Hello, I'm <br /><span class="h3 text-uppercase fw-bolder">Aditya Pratap</span>
                             </h1>
                             <p class="lead text-white h6">
                                 And I'm
-                                <i><span id="typed2" class="text-green h4 text-uppercase"></span></i>
+                                <i><span id="typed2" class="text-green h4 text-uppercase">Java Developer</span></i>
                             </p>
                             <p class="lead text-white text-justify">
                                 I am a Java Web Developer. I like building simple, fast, and
@@ -61,19 +65,18 @@
                             </p>
                             <div class="row">
                                 <div class="col-sm-6 mt-4 d-flex justify-content-between">
-                                    <span class="btn btn-outline-success rounded-pill text-white">Hire Me!</span>
-                                    <span class="btn btn-outline-success rounded-pill text-white cv"><a
-                                            href="MyResume.pdf" download="true">Download CV</a></span>
+                                    <a class="btn btn-outline-success rounded-pill text-white" href="#contact">Hire Me!</a>
+                                    <a class="btn btn-outline-success rounded-pill text-white" href="MyResume.pdf" download>Download CV</a>
                                 </div>
                             </div>
                         </div>
                         <div class="col-sm-5">
                             <img src="2-removebg-preview.png"
-                                class="img-fluid mt-5 rounded-circle profile-img h-75" alt="Profile Picture" />
+                                class="img-fluid mt-5 rounded-circle profile-img h-75" alt="Aditya Pratap Vishwakarma" />
                         </div>
                     </div>
                 </div>
-            </div>
+            </section>
             <div class="row">
                 <div class="col-sm-10 mx-auto bg-black text-center py-3 text-light">
                     <marquee behavior="alternate" direction="right" scrollamount="5" loop="auto" onmouseenter="stop();"
@@ -88,15 +91,14 @@
                 </div>
             </div>
             <hr />
-            <div class="row" id="about">
+            <section class="row" id="about" aria-labelledby="about-heading">
                 <div class="col-sm-10 mx-auto">
-                    <h2 class="text-center mb-4 mt-5 text-green">About US</h2>
+                    <h2 id="about-heading" class="text-center mb-4 mt-5 text-green">About Me</h2>
                     <div class="row mt-5">
-                        <div class="col-sm-4" data-aos="fade-up"
-     data-aos-duration="1000">
+                        <div class="col-sm-4" data-aos="fade-up" data-aos-duration="1000">
                             <img src="3.jpg"
-                                class="img-fluid mt-5 mx-3 rounded-circle profile-img about-me-img"
-                                alt="About Me Image" />
+                                class="img-fluid d-block mt-5 mx-auto rounded-circle profile-img about-me-img"
+                                alt="Portrait of Aditya" />
                         </div>
                         <div class="col-sm-7 mx-auto text-light border border-light p-3" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="3000">
                             <p class="lead text-justify">
@@ -126,11 +128,11 @@
                         </div>
                     </div>
                 </div>
-            </div>
+            </section>
             <hr />
-            <div class="row bg-black text-white" id="skills">
+            <section class="row bg-black text-white" id="skills" aria-labelledby="skills-heading">
                 <div class="col-sm-10 mx-auto pt-5">
-                    <h2 class="text-center text-green">Skills</h2>
+                    <h2 id="skills-heading" class="text-center text-green">Skills</h2>
                     <div class="row pt-5"  data-aos="fade-up" data-aos-duration="2000">
                         <div class="col-sm-3 text-center p-4 hover-skill">
                             <i class="fa-brands fa-html5 orange fa-3x"></i>
@@ -200,17 +202,17 @@
                         </div>
                     </div>
                 </div>
-            </div>
+            </section>
             <hr />
-            <div class="row bg-black text-white" id="projects">
+            <section class="row bg-black text-white" id="projects" aria-labelledby="projects-heading">
                 <div class="col-sm-10 mx-auto py-5">
-                    <h2 class="text-center mb-4 text-green">Projects</h2>
+                    <h2 id="projects-heading" class="text-center mb-4 text-green">Projects</h2>
                     <div class="row my-5"   data-aos="fade-up" data-aos-duration="2000">
                         <div class="col-sm-6 mb-4">
-                            <a href="https://adityagit8009.github.io/Web-BNMC/" target="_blank"
+                            <a href="https://adityagit8009.github.io/Web-BNMC/" target="_blank" rel="noopener"
                                 class="text-decoration-none">
                                 <div class="card h-100">
-                                    <img src="Screen1.png" class="img-thumbnill" alt="Project 1 Image" />
+                                    <img src="Screen1.png" class="card-img-top" alt="" />
                                     <div class="card-body text-dark">
                                         <h5 class="card-title">
                                             Badri Narayan Mukteshwar College, Barhiya
@@ -220,9 +222,9 @@
                             </a>
                         </div>
                         <div class="col-sm-6 mb-4">
-                            <a href="#" target="_blank" class="text-decoration-none">
+                            <a href="Screen2.png" class="text-decoration-none" aria-label="View IIMM Ayodhya screenshot">
                                 <div class="card h-100">
-                                    <img src="Screen2.png" class="card-img-top" alt="Project 1 Image" />
+                                    <img src="Screen2.png" class="card-img-top" alt="" />
                                     <div class="card-body text-dark">
                                         <h5 class="card-title">IIMM Ayodhya</h5>
                                     </div>
@@ -232,9 +234,9 @@
                     </div>
                     <div class="row mb-5" data-aos="fade-up" data-aos-duration="3000">
                         <div class="col-sm-6 mb-4">
-                            <a href="#" target="_blank" class="text-decoration-none">
+                            <a href="Screen3.png" class="text-decoration-none" aria-label="View Taj Hotel screenshot">
                                 <div class="card h-100">
-                                    <img src="Screen3.png" class="card-img-top" alt="Project 1 Image" />
+                                    <img src="Screen3.png" class="card-img-top" alt="" />
                                     <div class="card-body text-dark">
                                         <h5 class="card-title">Taj Hotel</h5>
                                     </div>
@@ -242,9 +244,9 @@
                             </a>
                         </div>
                         <div class="col-sm-6 mb-4">
-                            <a href="#" target="_blank" class="text-decoration-none">
+                            <a href="Screen4.png" class="text-decoration-none" aria-label="View Vinegar and Jaggery Products screenshot">
                                 <div class="card h-100">
-                                    <img src="Screen4.png" class="card-img-top" alt="Project 1 Image" />
+                                    <img src="Screen4.png" class="card-img-top" alt="" />
                                     <div class="card-body text-dark">
                                         <h5 class="card-title">Vinegar and Jaggery Products</h5>
                                     </div>
@@ -253,24 +255,29 @@
                         </div>
                     </div>
                 </div>
-            </div>
-            <hr>
-            <div class="row bg-black text-white" id="contact">
+            </section>
+            <hr />
+            <section class="row bg-black text-white" id="contact" aria-labelledby="contact-heading">
                 <div class="col-sm-10 mx-auto py-5">
-                    <h2 class="text-center mb-4 text-green">Contact Me</h2>
+                    <h2 id="contact-heading" class="text-center mb-4 text-green">Contact Me</h2>
                     <div class="row"  data-aos="fade-right" data-aos-duration="3000">
-                        <div class="col-sm-5 d-flex social-icons mx-auto">
-                                    <a href="https://www.linkedin.com/in/aditya-pratap-vish/" target="_blank"><i
-                                            class="fa-brands fa-linkedin text-white heit"></i></a><br>
-                                    <a href="https://x.com/AdityapratapV" target="_blank"><i
-                                            class="fa-brands fa-x-twitter text-white heit"></i></a><br>
-                                    <a href="https://github.com/AdityaGit8009" target="_blank"><i
-                                            class="fa-brands fa-square-github text-white heit"></i></a><br>
-                                    <a href="https://www.instagram.com/code_with_aditya.0507" target="_blank"><i
-                                            class="fa-brands fa-square-instagram text-white heit"></i></a><br>
-                                    <a href="https://wa.me/917390916220" target="_blank"><i
-                                            class="fa-brands fa-whatsapp text-white heit"></i></a><br>
-                                </div>
+                        <div class="col-lg-8 d-flex flex-wrap justify-content-center gap-3 social-icons mx-auto">
+                            <a href="https://www.linkedin.com/in/aditya-pratap-vish/" target="_blank" rel="noopener">
+                                <i class="fa-brands fa-linkedin text-white heit" aria-hidden="true"></i> LinkedIn
+                            </a>
+                            <a href="https://x.com/AdityapratapV" target="_blank" rel="noopener">
+                                <i class="fa-brands fa-x-twitter text-white heit" aria-hidden="true"></i> X
+                            </a>
+                            <a href="https://github.com/AdityaGit8009" target="_blank" rel="noopener">
+                                <i class="fa-brands fa-square-github text-white heit" aria-hidden="true"></i> GitHub
+                            </a>
+                            <a href="https://www.instagram.com/code_with_aditya.0507" target="_blank" rel="noopener">
+                                <i class="fa-brands fa-square-instagram text-white heit" aria-hidden="true"></i> Instagram
+                            </a>
+                            <a href="https://wa.me/917390916220" target="_blank" rel="noopener">
+                                <i class="fa-brands fa-whatsapp text-white heit" aria-hidden="true"></i> WhatsApp
+                            </a>
+                        </div>
                     </div>
                     <div class="row" data-aos="fade-up" data-aos-duration="3000">
                         <div class="col-sm-6 mx-auto">
@@ -297,34 +304,19 @@
                         </div>
                     </div>
                 </div>
-            </div>
+            </section>
+        </main>
 
-            <div class="row bg-dark text-white">
+        <footer class="container-fluid bg-dark text-white">
+            <div class="row">
                 <div class="col-sm-12 mx-auto text-center py-3">
                     <p class="mb-0">© 2025 Aditya Pratap Vishwakarma. All rights reserved.</p>
                 </div>
             </div>
+        </footer>
 
-        </div>
         <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
         <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-        <script>
-            AOS.init();
-        </script>
-        <script>
-            var typed2 = new Typed("#typed2", {
-                strings: [
-                    "Java Developer",
-                    "Frontend Developer",
-                    "Full Stack Web Developer",
-                    "Web Developer",
-                ],
-                typeSpeed: 60,
-                backSpeed: 40,
-                loop: true,
-            });
-        </script>
+        <script src="assets/js/portfolio.js"></script>
     </body>
-
-
 </html>
