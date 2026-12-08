@@ -2,6 +2,8 @@
 
 Aditya is a Java web developer who works with Java, Servlet/JSP, Bootstrap, and MySQL. His portfolio brings together project previews, technical skills, and contact links. [Visit the portfolio](https://adityagit8009.github.io/Portfolio/) · [Download the CV (PDF)](MyResume.pdf)
 
+[Open the live demo on Vercel](https://adityagit-portfolio.vercel.app)
+
 ## Projects
 
 | Project | Preview |
