@@ -1,34 +1,36 @@
 # Aditya Pratap Vishwakarma | Portfolio
 
-Aditya is a Java web developer who works with Java, Servlet/JSP, Bootstrap, and MySQL. His portfolio brings together project previews, technical skills, and contact links. [Visit the portfolio](https://adityagit8009.github.io/Portfolio/) · [Download the CV (PDF)](MyResume.pdf)
+A static portfolio for a Java web developer in Lucknow. Browse the project directory by category, search for a technology or feature, and open a live project, source repository or saved screenshot. The search and category are stored in the page URL so filtered views can be shared. [Open the Vercel site](https://adityagit-portfolio.vercel.app/) · [Open GitHub Pages](https://adityagit8009.github.io/Portfolio/) · [Download the CV](MyResume.pdf)
 
-[Open the live demo on Vercel](https://adityagit-portfolio.vercel.app)
+## Selected projects
 
-## Projects
-
-| Project | Preview |
+| Project | What you can try |
 | --- | --- |
-| Badri Narayan Mukteshwar College, Barhiya | [Live site](https://adityagit8009.github.io/Web-BNMC/) · [Screenshot](Screen1.png) |
-| IIMM Ayodhya | [Screenshot](Screen2.png) |
-| Taj Hotel | [Screenshot](Screen3.png) |
-| Vinegar and Jaggery Products | [Screenshot](Screen4.png) |
+| [EnterpriseOS](https://adityagit-enterpriseos-planning.vercel.app/) | Zoom a project timeline and inspect a fictional task. |
+| [FurnitureSuite](https://adityagit-furniture-room-planner.vercel.app/) | Arrange, rotate and save sample furniture in a room. |
+| [Launchpad](https://adityagit-launchpad-opportunities.vercel.app/) | Search fictional opportunities by role or company. |
+| [BNMC College](https://adityagit-bnmc-college.vercel.app/) | Browse campus information, courses, admissions and galleries. |
+| [Taj Hotel](https://adityagit-taj-hotel-demo.vercel.app/) | Explore destinations, hotels, experiences and offers in the website demo. |
+| [Music library](https://adityagit-spotify-library.vercel.app/Spotify/index.html) | Search artwork and use the keyboard-accessible player. |
+| [Calculator](https://adityagit-calculator.vercel.app/Calculator/index.html) | Evaluate typed arithmetic with Enter or use the keypad. |
 
-## Local preview
+The [IIMM Ayodhya](Screen2.png) and [Vinegar and Jaggery Products](Screen4.png) cards link to saved screenshots.
 
-From the repository root, start a static server with Python 3.
+## Preview and build
+
+From the repository root, serve the page with Python 3.
 
 ```sh
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open [the local portfolio](http://127.0.0.1:8000/). GitHub Pages serves the same entry point from the root of `main`.
+Open [the local portfolio](http://127.0.0.1:8000/). For Vercel, `node build-static.mjs` copies the public files into `dist/` using the allowlist in the build script.
 
-## Editing the site
-
-| File | What to edit |
+| File | Contents |
 | --- | --- |
-| [index.html](index.html) | Navigation, biography, skills, project cards, and contact links |
-| [assets/css/portfolio.css](assets/css/portfolio.css) | Site colors, layout adjustments, and animations layered over [Bootstrap 5.2.3](bootstrap.css) |
-| [assets/js/portfolio.js](assets/js/portfolio.js) | Rotating role titles with Typed.js and scroll effects with AOS |
+| [index.html](index.html) | Project descriptions and links, biography, skills and contact information |
+| [assets/css/portfolio.css](assets/css/portfolio.css) | Responsive layout, colors and keyboard focus styles |
+| [assets/js/portfolio.js](assets/js/portfolio.js) | Project search, URL state and the WhatsApp draft form |
+| [assets/projects/](assets/projects/) | Screenshots of the public demos |
 
-The portraits, project screenshots, and CV are in the repository root. Font Awesome, Typed.js, and AOS load from CDNs. Visitors can reach Aditya through the social links in [Contact](https://adityagit8009.github.io/Portfolio/#contact). The form is a static preview.
+The project cards and direct contact links remain available with JavaScript disabled. The contact form opens a WhatsApp draft for the visitor to review and send.
